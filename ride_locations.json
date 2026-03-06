@@ -1,0 +1,63 @@
+{
+ "Pirates of the Caribbean":{"lat":33.8121,"lng":-117.9189,"land":"New Orleans Square","park":"Disneyland"},
+ "Haunted Mansion":{"lat":33.8124,"lng":-117.9184,"land":"New Orleans Square","park":"Disneyland"},
+ "Indiana Jones Adventure":{"lat":33.8116,"lng":-117.9203,"land":"Adventureland","park":"Disneyland"},
+ "Jungle Cruise":{"lat":33.8119,"lng":-117.9192,"land":"Adventureland","park":"Disneyland"},
+ "Walt Disney's Enchanted Tiki Room":{"lat":33.8120,"lng":-117.9196,"land":"Adventureland","park":"Disneyland"},
+
+ "Big Thunder Mountain Railroad":{"lat":33.8126,"lng":-117.9196,"land":"Frontierland","park":"Disneyland"},
+ "Mark Twain Riverboat":{"lat":33.8129,"lng":-117.9192,"land":"Frontierland","park":"Disneyland"},
+ "Sailing Ship Columbia":{"lat":33.8130,"lng":-117.9193,"land":"Frontierland","park":"Disneyland"},
+
+ "Space Mountain":{"lat":33.8127,"lng":-117.9170,"land":"Tomorrowland","park":"Disneyland"},
+ "Star Tours":{"lat":33.8124,"lng":-117.9166,"land":"Tomorrowland","park":"Disneyland"},
+ "Buzz Lightyear Astro Blasters":{"lat":33.8129,"lng":-117.9168,"land":"Tomorrowland","park":"Disneyland"},
+ "Finding Nemo Submarine Voyage":{"lat":33.8134,"lng":-117.9172,"land":"Tomorrowland","park":"Disneyland"},
+ "Autopia":{"lat":33.8132,"lng":-117.9164,"land":"Tomorrowland","park":"Disneyland"},
+ "Astro Orbitor":{"lat":33.8125,"lng":-117.9169,"land":"Tomorrowland","park":"Disneyland"},
+
+ "Matterhorn Bobsleds":{"lat":33.8133,"lng":-117.9176,"land":"Fantasyland","park":"Disneyland"},
+ "it's a small world":{"lat":33.8145,"lng":-117.9181,"land":"Fantasyland","park":"Disneyland"},
+ "King Arthur Carrousel":{"lat":33.8137,"lng":-117.9180,"land":"Fantasyland","park":"Disneyland"},
+ "Peter Pan's Flight":{"lat":33.8139,"lng":-117.9182,"land":"Fantasyland","park":"Disneyland"},
+ "Snow White's Enchanted Wish":{"lat":33.8138,"lng":-117.9181,"land":"Fantasyland","park":"Disneyland"},
+ "Pinocchio's Daring Journey":{"lat":33.8138,"lng":-117.9180,"land":"Fantasyland","park":"Disneyland"},
+ "Mr. Toad's Wild Ride":{"lat":33.8139,"lng":-117.9180,"land":"Fantasyland","park":"Disneyland"},
+ "Alice in Wonderland":{"lat":33.8136,"lng":-117.9177,"land":"Fantasyland","park":"Disneyland"},
+ "Mad Tea Party":{"lat":33.8135,"lng":-117.9176,"land":"Fantasyland","park":"Disneyland"},
+ "Dumbo the Flying Elephant":{"lat":33.8136,"lng":-117.9179,"land":"Fantasyland","park":"Disneyland"},
+ "Storybook Land Canal Boats":{"lat":33.8137,"lng":-117.9178,"land":"Fantasyland","park":"Disneyland"},
+ "Casey Jr Circus Train":{"lat":33.8141,"lng":-117.9180,"land":"Fantasyland","park":"Disneyland"},
+
+ "Mickey & Minnie's Runaway Railway":{"lat":33.8149,"lng":-117.9195,"land":"Mickey's Toontown","park":"Disneyland"},
+ "Roger Rabbit's Car Toon Spin":{"lat":33.8151,"lng":-117.9192,"land":"Mickey's Toontown","park":"Disneyland"},
+ "Chip 'n' Dale's Gadget Coaster":{"lat":33.8152,"lng":-117.9194,"land":"Mickey's Toontown","park":"Disneyland"},
+
+ "Millennium Falcon: Smugglers Run":{"lat":33.8140,"lng":-117.9211,"land":"Galaxy's Edge","park":"Disneyland"},
+ "Star Wars: Rise of the Resistance":{"lat":33.8133,"lng":-117.9222,"land":"Galaxy's Edge","park":"Disneyland"},
+
+ "Radiator Springs Racers":{"lat":33.8058,"lng":-117.9186,"land":"Cars Land","park":"DCA"},
+ "Mater's Junkyard Jamboree":{"lat":33.8062,"lng":-117.9184,"land":"Cars Land","park":"DCA"},
+ "Luigi's Rollickin' Roadsters":{"lat":33.8061,"lng":-117.9188,"land":"Cars Land","park":"DCA"},
+
+ "Guardians of the Galaxy – Mission Breakout":{"lat":33.8064,"lng":-117.9189,"land":"Avengers Campus","park":"DCA"},
+ "WEB SLINGERS: A Spider-Man Adventure":{"lat":33.8068,"lng":-117.9187,"land":"Avengers Campus","park":"DCA"},
+
+ "Incredicoaster":{"lat":33.8079,"lng":-117.9207,"land":"Pixar Pier","park":"DCA"},
+ "Toy Story Midway Mania":{"lat":33.8077,"lng":-117.9202,"land":"Pixar Pier","park":"DCA"},
+ "Jessie's Critter Carousel":{"lat":33.8076,"lng":-117.9201,"land":"Pixar Pier","park":"DCA"},
+ "Inside Out Emotional Whirlwind":{"lat":33.8074,"lng":-117.9203,"land":"Pixar Pier","park":"DCA"},
+
+ "Soarin' Around the World":{"lat":33.8089,"lng":-117.9182,"land":"Grizzly Peak","park":"DCA"},
+ "Grizzly River Run":{"lat":33.8095,"lng":-117.9186,"land":"Grizzly Peak","park":"DCA"},
+ "Redwood Creek Challenge Trail":{"lat":33.8098,"lng":-117.9183,"land":"Grizzly Peak","park":"DCA"},
+
+ "The Little Mermaid – Ariel's Undersea Adventure":{"lat":33.8070,"lng":-117.9214,"land":"Paradise Gardens Park","park":"DCA"},
+ "Golden Zephyr":{"lat":33.8073,"lng":-117.9212,"land":"Paradise Gardens Park","park":"DCA"},
+ "Silly Symphony Swings":{"lat":33.8071,"lng":-117.9211,"land":"Paradise Gardens Park","park":"DCA"},
+ "Jumpin' Jellyfish":{"lat":33.8072,"lng":-117.9213,"land":"Paradise Gardens Park","park":"DCA"},
+
+ "Monsters, Inc. Mike & Sulley to the Rescue":{"lat":33.8076,"lng":-117.9173,"land":"Hollywood Land","park":"DCA"},
+ "Animation Academy":{"lat":33.8075,"lng":-117.9174,"land":"Hollywood Land","park":"DCA"},
+ "Turtle Talk with Crush":{"lat":33.8074,"lng":-117.9175,"land":"Hollywood Land","park":"DCA"}
+}
