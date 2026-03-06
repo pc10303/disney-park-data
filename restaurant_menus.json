@@ -1,0 +1,38 @@
+{
+ "Jolly Holiday Bakery Cafe":{
+  "park":"Disneyland",
+  "land":"Main Street",
+  "items":[
+   {"name":"Raspberry Rose Macaron","category":"dessert"},
+   {"name":"Matterhorn Macaroon","category":"dessert"},
+   {"name":"Grilled Cheese Sandwich","category":"sandwich"}
+  ]
+ },
+
+ "Mint Julep Bar":{
+  "park":"Disneyland",
+  "land":"New Orleans Square",
+  "items":[
+   {"name":"Mickey Beignets","category":"dessert"},
+   {"name":"Mint Julep","category":"drink"}
+  ]
+ },
+
+ "Schmoozies":{
+  "park":"DCA",
+  "land":"Hollywood Land",
+  "items":[
+   {"name":"Strawberry Smoothie","category":"drink"},
+   {"name":"Cold Brew Coffee","category":"drink"}
+  ]
+ },
+
+ "Flo's V8 Cafe":{
+  "park":"DCA",
+  "land":"Cars Land",
+  "items":[
+   {"name":"Chocolate Milkshake","category":"dessert"},
+   {"name":"Roast Beef Sandwich","category":"entree"}
+  ]
+ }
+}
